@@ -19,9 +19,6 @@ export default function Sidebar() {
                 Τα ταξίδια σου
                 </h2>                <Link href="/trips/trip1" className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium hover:bg-accent hover:font-bold">Λισαβόνα</Link>
             </div>
-            <div>
-                
-            </div>
         </nav>
     );
 }

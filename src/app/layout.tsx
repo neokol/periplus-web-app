@@ -27,9 +27,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={cn("h-full", "antialiased", geistSans.variable, geistMono.variable, "font-sans", figtree.variable)}
     >
-      <body className="min-h-full flex flex-col">
+      <body className="flex min-h-full">
         <Sidebar />
-        {children}</body>
+        <main className="flex-1 min-w-0 p-8">{children}</main></body>
     </html>
   );
 }
